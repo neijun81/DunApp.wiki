@@ -4,5 +4,7 @@ Dun app es una aplicación no oficial para el juego Dungeon Universalis. Aunque 
 
 [Descarga](https://github.com/neijun81/DunApp/releases/tag/v0.80)
 
-La pantalla inicial de la aplicación tiene las siguientes opciones:
+Esta es la pantalla inicial de la aplicación.
 ![Captura de pantalla 2024-02-19 112346](https://github.com/neijun81/DunApp/assets/127298284/b135e4fa-e57d-4eeb-8fef-1de2fcff5d5b)
+
+Dispone de las siguientes opciones
