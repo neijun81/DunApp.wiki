@@ -1,0 +1,1 @@
+Desde la pantalla nueva partida se puede iniciar aventuras independientes. 
